@@ -1,5 +1,7 @@
 ## Static Site Generator Exercise
 
+Initial Commit
+
 The Eleventy exercise is located in [`ssg-exercise/`](./ssg-exercise/).
 
 The exercise generates two pages from my existing portfolio:

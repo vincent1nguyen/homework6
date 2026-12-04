@@ -1,0 +1,68 @@
+---
+layout: base.njk
+title: Portfolio
+extraJS: /sticky-notes.js
+---
+<article>
+  <h2>Introductory</h2>
+  <p>
+    Hello! My name is Vincent Nguyen and I'm a senior studying computer
+    science at UC San Diego. I'm interesting in
+    <strong>cloud development, devops, and IT</strong>. My current mindset
+    is <i>learn by doing</i> , so I'm building small cloud projects to
+    strengthen my fundamentals
+  </p>
+
+  <h3>Hobbies</h3>
+  <p>
+    Outside of working, I love going to the gym and getting a good
+    workout. I <em>especially</em> enjoy playing <b>basketball</b> or
+    going for a <b>run</b> whenever I can. <br />
+  </p>
+
+  <h3>Technical Skills</h3>
+
+  <ul>
+    <li>Python</li>
+    <li>JavaScript</li>
+    <li>React</li>
+    <li>AWS</li>
+    <li>SQL</li>
+  </ul>
+</article>
+
+<section>
+  <sticky-notes></sticky-notes>
+  <noscript>
+    <p>
+      Enable JavaScript to load sticky notes and live cat facts.
+    </p>
+  </noscript>
+
+  <button id="toggle-compact" type="button">Toggle Compact View</button>
+</section>
+
+<h3>Contact Me</h3>
+
+<form>
+  <fieldset>
+    <legend>Contact Information</legend>
+
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" />
+
+    <br />
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" />
+
+    <br />
+
+    <label for="message">Message:</label>
+    <textarea id="message" name="message"></textarea>
+
+    <br />
+
+    <button type="submit">Send Message</button>
+  </fieldset>
+</form>

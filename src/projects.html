@@ -1,0 +1,21 @@
+---
+layout: base.njk
+title: Projects
+---
+
+<h1>My Projects</h1>
+
+<p>Explore some of the projects I have worked on.</p>
+
+<section class="project-list">
+  {% for project in projects %}
+  <article class="project-card">
+    <h2>{{ project.title }}</h2>
+    <p>{{ project.summary }}</p>
+
+    <a href="/projects/{{ project.slug }}/">
+      View Project Details
+    </a>
+  </article>
+  {% endfor %}
+</section>

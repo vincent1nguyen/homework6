@@ -1,0 +1,26 @@
+[
+  {
+    "title": "OpenRefine Translation Feature",
+    "slug": "openrefine",
+    "github": "https://github.com/cse190largecodebasesfall2026/openRefine-ryan11037-vincent1nguyen/tree/assignment3",
+    "summary": "A column translation feature for an open-source data cleaning application.",
+    "description": "Developed a translation feature for OpenRefine using Java, JavaScript, and LibreTranslate. The feature supports translation previews, batch processing, error handling, and background execution.",
+    "goal": "Allow users to translate large datasets efficiently while maintaining control over translation errors and data privacy."
+  },
+  {
+    "title": "TCP Protocol Implementation",
+    "slug": "tcp-implementation",
+    "github": "https://github.com/ucsd-cse123-fa26/project-1a-vincent1nguyen",
+    "summary": "An implementation of reliable data transmission using TCP concepts.",
+    "description": "Implemented a transport layer protocol in C as part of a computer networking course.",
+    "goal": "Understand how reliable communication is achieved over a network."
+  },
+  {
+  "title": "Software Router Implementation",
+  "slug": "software-router",
+  "github": "https://github.com/ucsd-cse123-fa26/project-2-vincent1nguyen",
+  "summary": "Implemented a software-based IPv4 router in C that forwards packets between networks.",
+  "description": "Developed a software router that processes Ethernet, ARP, and IPv4 packets. Implemented longest prefix matching for routing decisions, ARP caching for MAC address resolution, packet queuing, TTL handling, and ICMP error responses. Tested packet forwarding and network connectivity using Mininet and Wireshark.",
+  "goal": "Develop a deeper understanding of network-layer protocols, packet forwarding, routing tables, and low-level network programming."
+}
+]

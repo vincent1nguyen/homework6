@@ -7,9 +7,11 @@ pagination:
 permalink: "/projects/{{ project.slug }}/index.html"
 eleventyComputed:
   title: "{{ project.title }}"
+extraJS: /github-project.js
 ---
 
 <article class="project-detail">
+
   <a href="/projects/">← Back to Projects</a>
 
   <h1>{{ project.title }}</h1>
@@ -26,8 +28,36 @@ eleventyComputed:
   </section>
 
   {% if project.github %}
-  <a href="{{ project.github }}" target="_blank" rel="noopener noreferrer">
-    View GitHub Repository
-  </a>
+  <section class="github-section">
+
+    <h2>GitHub Repository Overview</h2>
+
+    <p>
+      Explore the project's source code and development activity
+      through live repository information from GitHub.
+    </p>
+
+    <a href="{{ project.github }}"
+       target="_blank"
+       rel="noopener noreferrer">
+      View GitHub Repository
+    </a>
+
+    <button id="github-view-toggle" type="button" hidden>
+      Switch to Compact View
+    </button>
+
+    <github-project repository="{{ project.github }}">
+    </github-project>
+
+    <noscript>
+      <p>
+        Enable JavaScript to view live repository information,
+        or use the GitHub repository link above.
+      </p>
+    </noscript>
+
+  </section>
   {% endif %}
+
 </article>

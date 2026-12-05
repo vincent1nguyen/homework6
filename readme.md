@@ -32,10 +32,10 @@ To verify that the shared layout works, modify the footer in `src/_includes/foot
 
 Affected pages:
 
-- [Home](DEPLOYED_URL/)
-- [Projects](DEPLOYED_URL/projects/)
-- [About](DEPLOYED_URL/about/)
-- [Current Project](DEPLOYED_URL/current/)
+- [Home](https://animated-babka-c73d5b.netlify.app/)
+- [Projects](https://animated-babka-c73d5b.netlify.app/projects/)
+- [About](https://animated-babka-c73d5b.netlify.app/about/)
+- [Current Project](https://animated-babka-c73d5b.netlify.app/current/)
 
 ### Part 2 — Generated Collection
 
@@ -47,8 +47,8 @@ To verify that the collection works, I added my Software Router Implementation p
 
 Affected pages:
 
-- [Project Index](DEPLOYED_URL/projects/)
-- [Software Router Implementation](DEPLOYED_ROUTER_DETAIL_URL)
+- [Project Index](https://animated-babka-c73d5b.netlify.app/projects/)
+- [Software Router Implementation](http://localhost:8080/projects/software-router/)
 
 ## Portfolio Walkthrough
 
